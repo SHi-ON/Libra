@@ -1,11 +1,10 @@
-import urllib.request
-import json
-
+import requests
 
 url = 'https://api.coindesk.com/v1/bpi/currentprice/btc.json'
-response = urllib.request.urlopen(url)
-data = json.loads(response.read())
+response = requests.get(url=url)
+data = response.json()
 
 print(data)
-print(data['bpi']['USD']['rate'])
+print( '=' * 30)
+print('Current price: ${}'.format(data['bpi']['USD']['rate'][:-2]))
 
