@@ -1,0 +1,14 @@
+[project]
+name = "libra"
+version = "0.1.0"
+description = "CLI to list CoinMarketCap cryptocurrencies, recent additions, and watchlist popularity."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests"]
+
+[project.scripts]
+libra-monitor = "monitor:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
